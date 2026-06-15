@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "Кинопоиск → Кинокино",
+  "version": "1.0.0",
+  "description": "Открывает текущую страницу kinopoisk.ru на kinokino.vip одной кнопкой.",
+  "author": "meanx (https://github.com/meanxson)",
+  "homepage_url": "https://github.com/meanxson",
+  "action": {
+    "default_title": "Посмотреть на kinokino.vip",
+    "default_popup": "popup.html"
+  },
+  "permissions": ["tabs"],
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
